@@ -42,6 +42,6 @@ This privacy policy may be updated to reflect changes to the application or appl
 
 For questions regarding this privacy policy, please contact:
 
-joevdennne
+joevdenne
 
 joevdenne@hotmail.com
